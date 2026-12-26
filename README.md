@@ -9,6 +9,7 @@
 - `body-map/body.json`: контуры силуэта.
 - `body-map/face.js`: лицо с зонами (нарисовано для сайта).
 - `body-map/rhythm.js`: упражнение под музыку (плитки, комплексы из разных частей тела, подсветка на фигуре).
+- `body-map/music/`: треки CC0 с OpenGameArt.org, список авторов в `body-map/music/CREDITS.md`.
 - `body-map/zones.md`: тексты для чтения и правок.
 
 Запуск: открыть папку `body-map` через любой статический сервер, например `python3 -m http.server`.
