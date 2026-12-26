@@ -4,7 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Карта тела</title>
-<meta name="claude:search" content="Карта тела: сайт с интерактивным силуэтом человека спереди и сзади. Отмечаешь, где сейчас что-то чувствуется, выбираешь одно или несколько ощущений (сжатие, тепло, пустота, ком и другие) и читаешь простыми словами, что это может значить. Со временем видна тепловая карта, где обычно живёт напряжение. Есть справочник зон и ощущений и полсотни упражнений с пошаговым таймером и дыхательным кругом. Похоже на дневник телесных ощущений или body scan.">
+<meta name="claude:search" content="Карта тела: сайт с силуэтом человека, где отмечаешь, где и что чувствуется (сжатие, тепло, пустота), и читаешь простыми словами, что это может значить. Со временем видна тепловая карта напряжения. Есть справочник зон и ощущений, упражнения с таймером и ритм-разминка: плитки падают под музыку, а нужная часть тела подсвечивается. Похоже на дневник ощущений и ритм-игру.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Карта тела">
+<meta name="theme-color" content="#1e2742">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap">
 <style>
@@ -161,7 +168,7 @@ footer b{color:#fff}
 <div class="hdr"><div class="wrap">
   <a class="logo" href="#mark">Карта тела</a>
   <nav class="menu" aria-label="Разделы">
-    <a href="#mark">Отметить</a><a href="#map">Моя карта</a><a href="#zones">Зоны</a><a href="#feel">Ощущения</a><a href="#ex">Упражнения</a><a href="#faq">Вопросы</a>
+    <a href="#mark">Отметить</a><a href="#map">Моя карта</a><a href="#zones">Зоны</a><a href="#feel">Ощущения</a><a href="#ex">Упражнения</a><a href="#rhythm">Ритм</a><a href="#faq">Вопросы</a>
   </nav>
 </div></div>
 
@@ -249,7 +256,12 @@ footer b{color:#fff}
   <div class="ad" style="margin-top:24px"><small>Реклама</small><b>Место для партнёра</b><span class="mute" style="font-size:14px">Сюда можно поставить свой курс, канал или консультацию.</span></div>
 </div></section>
 
-<section class="s" id="faq"><div class="wrap">
+<section class="s" id="rhythm"><div class="wrap">
+  <header><h2>Ритм-разминка</h2><p class="mute">Плитки падают под музыку. Когда плитка касается линии, двигай нужной частью тела: на фигуре она подсветится. Классика, народные мелодии, свои ритмы или твой собственный трек.</p></header>
+  <div id="rhythmApp"></div>
+</div></section>
+
+<section class="s alt" id="faq"><div class="wrap">
   <header><h2>Вопросы</h2></header>
   <div class="faq" id="faql"></div>
 </div></section>
@@ -288,6 +300,7 @@ footer b{color:#fff}
 <div class="toast" id="toast" hidden><span id="tmsg"></span><button id="undo">Отменить</button></div>
 
 <script src="content.js"></script>
+<script src="rhythm.js" defer></script>
 <script>
 {
 const {KINDS,SENS,LVL,Z,EX,FAQ}=window.BM;
